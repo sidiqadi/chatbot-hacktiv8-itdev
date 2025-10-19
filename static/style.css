@@ -1,0 +1,110 @@
+/* --- Umum --- */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #ece5dd;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* --- Chat container utama --- */
+.chat-container {
+  width: 400px;
+  height: 600px;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* --- Header --- */
+.chat-header {
+  background-color: #075e54;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-weight: 500;
+}
+
+/* --- Chat box --- */
+.chat-box {
+  flex: 1;
+  background-color: #e5ddd5;
+  padding: 10px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* --- Pesan umum --- */
+.message {
+  display: inline-block;
+  max-width: 70%;
+  padding: 8px 12px;
+  margin: 6px 0;
+  border-radius: 10px;
+  line-height: 1.4;
+  word-wrap: break-word;
+  position: relative;
+}
+
+/* --- Pesan User (kanan) --- */
+.message.user {
+  background-color: #dcf8c6;
+  align-self: flex-end;
+  border-bottom-right-radius: 0;
+}
+
+/* --- Pesan Bot (kiri) --- */
+.message.bot {
+  background-color: #fff;
+  align-self: flex-start;
+  border-bottom-left-radius: 0;
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Input Chat --- */
+.chat-input {
+  display: flex;
+  padding: 10px;
+  background-color: #f0f0f0;
+  border-top: 1px solid #ddd;
+}
+
+.chat-input input {
+  flex: 1;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 20px;
+  outline: none;
+  font-size: 15px;
+}
+
+.chat-input button {
+  background-color: #128c7e;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  margin-left: 8px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.chat-input button:hover {
+  background-color: #0d7b6a;
+}
+
+/* Scrollbar halus */
+.chat-box::-webkit-scrollbar {
+  width: 6px;
+}
+
+.chat-box::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 3px;
+}
